@@ -1,0 +1,219 @@
+[
+    {
+        "model": "companies.nafcode",
+        "fields": {
+            "naf_code": "62.01Z",
+            "label": "Programmation informatique"
+        }
+    },
+    {
+        "model": "companies.nafcode",
+        "fields": {
+            "naf_code": "62.02A",
+            "label": "Conseil en systèmes et logiciels informatiques"
+        }
+    },
+    {
+        "model": "companies.nafcode",
+        "fields": {
+            "naf_code": "62.02B",
+            "label": "Tierce maintenance de systèmes et d'applications informatiques"
+        }
+    },
+    {
+        "model": "companies.nafcode",
+        "fields": {
+            "naf_code": "62.03Z",
+            "label": "Gestion d'installations informatiques"
+        }
+    },
+    {
+        "model": "companies.nafcode",
+        "fields": {
+            "naf_code": "62.09Z",
+            "label": "Autres activités informatiques"
+        }
+    },
+    {
+        "model": "companies.nafcode",
+        "fields": {
+            "naf_code": "63.11Z",
+            "label": "Traitement de données, hébergement et activités connexes"
+        }
+    },
+    {
+        "model": "companies.nafcode",
+        "fields": {
+            "naf_code": "63.12Z",
+            "label": "Portails Internet"
+        }
+    },
+    {
+        "model": "companies.nafcode",
+        "fields": {
+            "naf_code": "61.10Z",
+            "label": "Télécommunications filaires"
+        }
+    },
+    {
+        "model": "companies.nafcode",
+        "fields": {
+            "naf_code": "61.20Z",
+            "label": "Télécommunications sans fil"
+        }
+    },
+    {
+        "model": "companies.nafcode",
+        "fields": {
+            "naf_code": "61.30Z",
+            "label": "Télécommunications par satellite"
+        }
+    },
+    {
+        "model": "companies.nafcode",
+        "fields": {
+            "naf_code": "61.90Z",
+            "label": "Autres activités de télécommunication"
+        }
+    },
+    {
+        "model": "companies.nafcode",
+        "fields": {
+            "naf_code": "58.21Z",
+            "label": "Édition de jeux électroniques"
+        }
+    },
+    {
+        "model": "companies.nafcode",
+        "fields": {
+            "naf_code": "58.29A",
+            "label": "Édition de logiciels système et de réseau"
+        }
+    },
+    {
+        "model": "companies.nafcode",
+        "fields": {
+            "naf_code": "58.29B",
+            "label": "Édition de logiciels outils de développement et de langages"
+        }
+    },
+    {
+        "model": "companies.nafcode",
+        "fields": {
+            "naf_code": "58.29C",
+            "label": "Édition de logiciels applicatifs"
+        }
+    },
+    {
+        "model": "companies.nafcode",
+        "fields": {
+            "naf_code": "95.11Z",
+            "label": "Réparation d'ordinateurs et d'équipements périphériques"
+        }
+    },
+    {
+        "model": "companies.nafcode",
+        "fields": {
+            "naf_code": "46.51Z",
+            "label": "Commerce de gros d'ordinateurs et équipements informatiques"
+        }
+    },
+    {
+        "model": "companies.nafcode",
+        "fields": {
+            "naf_code": "47.41Z",
+            "label": "Commerce de détail d'ordinateurs et logiciels"
+        }
+    },
+    {
+        "model": "companies.nafcode",
+        "fields": {
+            "naf_code": "64.11Z",
+            "label": "Activités de banque centrale"
+        }
+    },
+    {
+        "model": "companies.nafcode",
+        "fields": {
+            "naf_code": "64.19Z",
+            "label": "Autres intermédiations monétaires"
+        }
+    },
+    {
+        "model": "companies.nafcode",
+        "fields": {
+            "naf_code": "64.20Z",
+            "label": "Activités des sociétés holding"
+        }
+    },
+    {
+        "model": "companies.nafcode",
+        "fields": {
+            "naf_code": "65.11Z",
+            "label": "Assurance vie"
+        }
+    },
+    {
+        "model": "companies.nafcode",
+        "fields": {
+            "naf_code": "65.12Z",
+            "label": "Autres assurances"
+        }
+    },
+    {
+        "model": "companies.nafcode",
+        "fields": {
+            "naf_code": "26.11Z",
+            "label": "Fabrication de composants électroniques"
+        }
+    },
+    {
+        "model": "companies.nafcode",
+        "fields": {
+            "naf_code": "26.12Z",
+            "label": "Fabrication de cartes électroniques assemblées"
+        }
+    },
+    {
+        "model": "companies.nafcode",
+        "fields": {
+            "naf_code": "26.20Z",
+            "label": "Fabrication d'ordinateurs et d'équipements périphériques"
+        }
+    },
+    {
+        "model": "companies.nafcode",
+        "fields": {
+            "naf_code": "26.30Z",
+            "label": "Fabrication d'équipements de communication"
+        }
+    },
+    {
+        "model": "companies.nafcode",
+        "fields": {
+            "naf_code": "70.22Z",
+            "label": "Conseil pour les affaires et autres conseils de gestion"
+        }
+    },
+    {
+        "model": "companies.nafcode",
+        "fields": {
+            "naf_code": "71.12B",
+            "label": "Ingénierie, études techniques"
+        }
+    },
+    {
+        "model": "companies.nafcode",
+        "fields": {
+            "naf_code": "72.19Z",
+            "label": "Recherche-développement en sciences physiques et naturelles"
+        }
+    },
+    {
+        "model": "companies.nafcode",
+        "fields": {
+            "naf_code": "52.10B",
+            "label": "Entreposage et stockage non frigorifique"
+        }
+    }
+]
